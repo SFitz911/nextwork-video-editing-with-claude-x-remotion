@@ -1,0 +1,5 @@
+$ npm ci --silent >/dev/null 2>&1; npm test 2>&1 | grep -q 'pass 25' && mkdir -p /tmp/rem && npx remotion render src/index.jsx Lower /tmp/rem/l.mp4 --browser-executable=/usr/bin/google-chrome --log=error >/dev/null 2>&1 && ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height -of csv=p=0 /tmp/rem/l.mp4 | grep -q '1280,720,240' && echo REMOTION OK
+
+REMOTION OK
+
+[exit code 0]

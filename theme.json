@@ -1,0 +1,74 @@
+{
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "compositions": {
+    "Lower": { "durationFrames": 240 },
+    "Split": { "durationFrames": 300 }
+  },
+  "colors": {
+    "background": "#0b1d2e",
+    "titlePanel": "rgba(5, 15, 25, 0.72)",
+    "title": "#ffffff",
+    "subtitle": "#f5a623",
+    "barBackground": "#0f3b63",
+    "barAccent": "#f5a623",
+    "name": "#ffffff",
+    "role": "#f5a623",
+    "diagramBox": "#15406b",
+    "diagramBoxStroke": "#f5a623",
+    "diagramArrow": "#f5a623",
+    "diagramText": "#ffffff"
+  },
+  "font": {
+    "family": "Helvetica, Arial, sans-serif",
+    "sizes": {
+      "title": 96,
+      "subtitle": 32,
+      "name": 50,
+      "role": 30,
+      "diagram": 28
+    }
+  },
+  "title": {
+    "text": "Pre-Launch Interviews",
+    "subtitle": "Source: NASA Image and Video Library",
+    "startFrame": 9,
+    "enterFrames": 15,
+    "holdFrames": 75,
+    "exitFrames": 15,
+    "startScale": 0.6,
+    "spring": { "damping": 12, "stiffness": 140, "mass": 0.8 }
+  },
+  "lowerThird": {
+    "name": "Jessica Meir",
+    "role": "NASA astronaut",
+    "startFrame": 120,
+    "slideInFrames": 18,
+    "holdFrames": 72,
+    "slideOutFrames": 18,
+    "slideInEasing": "easeOut",
+    "slideOutEasing": "easeIn",
+    "barWidth": 640,
+    "barHeight": 132,
+    "accentWidth": 10,
+    "marginLeft": 60,
+    "marginBottom": 90,
+    "paddingX": 32
+  },
+  "split": {
+    "slideStartSeconds": 5,
+    "slideSeconds": 0.7,
+    "slideEasing": "easeInOut",
+    "diagramHeightFraction": 0.3333,
+    "diagramStartDelayFrames": 0,
+    "diagramStepFrames": 14,
+    "diagramDrawFrames": 12,
+    "boxes": ["Interviewer question", "Astronaut answer", "Short edit"],
+    "boxWidth": 300,
+    "boxHeight": 110,
+    "boxGap": 140
+  }
+}

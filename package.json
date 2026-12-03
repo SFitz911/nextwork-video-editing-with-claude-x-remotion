@@ -1,0 +1,19 @@
+{
+  "name": "lower-third-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Remotion motion graphics over public/footage.mp4",
+  "scripts": {
+    "test": "node --test test/timing.test.js test/style.test.js",
+    "start": "remotion studio src/index.jsx --browser-executable=/usr/bin/google-chrome",
+    "render": "remotion render src/index.jsx Lower renders/lower-third.mp4 --browser-executable=/usr/bin/google-chrome",
+    "render:split": "remotion render src/index.jsx Split renders/split.mp4 --browser-executable=/usr/bin/google-chrome"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.548"
+  }
+}

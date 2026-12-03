@@ -1,0 +1,10 @@
+Build a Remotion (React) project in this folder that puts animated motion graphics over the real footage in public/footage.mp4 and renders to an MP4 entirely from code.
+
+Requirements:
+1. Composition `Lower` at 1280x720, 30 fps, 8 seconds (240 frames), showing the footage full-frame, with: a title card that scales up and fades in with a spring, holds, then fades out; and a lower-third bar (name "Jessica Meir", role line "NASA astronaut") that slides in from the left with an eased interpolate, holds, then slides and fades out. Every motion must be driven by useCurrentFrame/interpolate/spring, not CSS animations.
+2. One config file, `theme.json`, controls everything: colours, font family and sizes, the title and lower-third text, and every timing (start frame, duration of each animation, hold). Changing a colour or a timing in theme.json must change the render with no code edit. Load it with a plain import.
+3. Pure helper functions for the timing and layout maths in `src/timing.js` (no React in it) so they can be tested, and tests with Node's built-in `node:test` in `test/` that check the timing (when each element starts and ends from the theme), that values are clamped, and that a changed theme value changes the output. `npm test` runs them.
+4. `npm run render` renders `out/lower-third.mp4`. Run it. Check with ffprobe that it is 1280x720, 30 fps and 240 frames, and extract three frames (for example at 0.5 s, 2 s and 6 s) with ffmpeg to out/frames/ to see them yourself.
+5. Secret mission: a second composition `Split` (same footage, 1280x720, 30 fps, 10 s, `npm run render:split` -> out/split.mp4) where at exactly the 5-second mark the video slides down (an eased interpolate over about 0.7 s) to reveal a diagram in the top third of the frame. The diagram is an inline SVG of your own design, drawn in with the frames (boxes and arrows that appear one after another), explaining: interviewer question -> astronaut answer -> short edit. Check frames just before 5 s, mid-slide and after.
+
+Run `npm test` and both renders, fix whatever fails, then tell me what you built, what you checked, and what you were unsure about.
